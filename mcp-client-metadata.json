@@ -1,5 +1,5 @@
 {
-  "client_id": "https://SharanBaskar.github.io/timefold-mcp-cimd/mcp-client-metadata.json",
+  "client_id": "https://sharanbaskar.github.io/timefold-mcp-cimd/mcp-client-metadata.json",
   "client_name": "Autonomous SAB Solver",
   "redirect_uris": [
     "http://localhost:3030/autonomous/api/v1/oauth2-credential/callback"
